@@ -1,55 +1,50 @@
-# Wayne Club
+# Hi, I'm Wayne (Ting-Long) Wei 👋
 
-[![Website](https://img.shields.io/badge/website-wayneclub.com-111827?style=flat-square)](https://wayneclub.com)
-[![Deploy](https://img.shields.io/github/actions/workflow/status/wayneclub/wayneclub/container.yml?branch=main&style=flat-square&label=deploy)](https://github.com/wayneclub/wayneclub/actions/workflows/container.yml)
+[![Website](https://img.shields.io/badge/Website-wayneclub.com-007AFF?style=flat-square&logo=safari&logoColor=white)](https://wayneclub.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrwwei-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrwwei/)
+[![Email](https://img.shields.io/badge/Email-me%40wayneclub.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@wayneclub.com)
+[![繁體中文](https://img.shields.io/badge/Language-繁體中文-111827?style=flat-square)](README.zh-TW.md)
 
-**Live website:** [wayneclub.com](https://wayneclub.com)<br>
-**繁體中文:** [README.zh-TW.md](README.zh-TW.md)
+> Backend Software Engineer building reliable distributed systems, production AI services, and open-source developer tooling.
 
-Wayne Club is a static, trilingual personal website for Ting-Long (Wayne) Wei. It presents backend engineering, AI services, cloud infrastructure and open-source projects through an Apple-inspired interface.
+---
 
-## Languages
+### ✦ About Me
 
-- English: `/` and `/en/`
-- Traditional Chinese: `/zh-hant/`
-- Simplified Chinese: `/zh-hans/`
+- 💻 **Backend Engineering**: Experienced in building scalable banking systems (serving 2M+ users), high-concurrency microservices, and containerized cloud infrastructure.
+- 🤖 **AI & Systems Integration**: Designing practical AI workflows, automated data pipelines, and low-latency APIs.
+- 🎓 **Education**: M.S. in Computer Science from **University of Southern California (USC)** · B.S. from **National Cheng Kung University (NCKU)**.
+- 🛠️ **Open Source**: Creator of open-source tools with 690+ total GitHub stars.
 
-The site supports locale-aware content, light/dark appearance preferences, reduced motion, keyboard navigation and consent-gated analytics.
+---
 
-## Production deployment
+### ✦ Featured Projects
 
-Production is container-first:
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| **[Subtitle Downloader](https://github.com/wayneclub/Subtitle-Downloader)** | Multi-platform subtitle retrieval and dual-language merging suite supporting 20+ streaming services. | `Python` `Automation` `CLI` |
+| **[Apple Dictionary](https://github.com/wayneclub/Apple-Dictionary)** | macOS native dictionaries (Oxford, Cambridge, Merriam-Webster) with dark mode and offline audio pronunciation. | `macOS` `CSS` `Tooling` |
+| **[Wayne Club Portfolio](https://wayneclub.com)** | Trilingual, accessible personal portfolio inspired by Apple design aesthetics and native materials. | `Static` `Docker` `Nginx` |
+| **[PassBar](https://github.com/wayneclub/PassBar)** | Interactive MBE-style bar exam practice application. | `Web` `Productivity` |
+| **[Mieru](https://github.com/wayneclub/Mieru)** | Sentiment and pattern discovery tool for food and service reviews. | `Python` `Data Analysis` |
 
-1. A push to `main` starts GitHub Actions.
-2. Actions checks, builds and tests the website Docker image.
-3. The verified image is published as `ghcr.io/wayneclub/wayneclub:latest`.
-4. `/home/ubuntu/docker/docker-compose.yml` runs that image.
-5. Watchtower updates the labeled container when a new image is available.
+---
 
-The production host does not serve files from the repository's `website/` directory and does not mount the website source into Nginx. Subscription and rule files are kept separately under `/home/ubuntu/appdata/wayneclub-runtime` and mounted only as runtime data.
+### ✦ Tech Stack & Skills
 
-## Repository layout
+- **Languages:** Python, Java, Go, TypeScript / JavaScript, SQL
+- **Backend & Cloud:** Microservices, RESTful APIs, Docker, CI/CD (GitHub Actions), Nginx, Linux, Cloudflare
+- **Core Principles:** Idempotency, high availability, observability, clean modular architecture
 
-- `website/` — source HTML, translations, assets, build scripts and tests
-- `Dockerfile` — reproducible multi-stage Nginx image build
-- `.github/workflows/container.yml` — test and GHCR deployment pipeline
-- `README.zh-TW.md` — Traditional Chinese project overview
+---
 
-## Local development
+### ✦ Connect with Me
 
-```sh
-cd website
-npm ci
-npm run build
-npm run check
-npm test
-```
+- 🌐 **Personal Website:** [wayneclub.com](https://wayneclub.com)
+- 📄 **Résumé:** [Download PDF](https://wayneclub.com/assets/Ting-Long-Wei-Resume.pdf)
+- 💼 **LinkedIn:** [linkedin.com/in/mrwwei](https://www.linkedin.com/in/mrwwei/)
+- ✉️ **Email:** [me@wayneclub.com](mailto:me@wayneclub.com)
 
-To preview the generated files with Docker from the repository root:
+---
 
-```sh
-docker build -t wayneclub-website .
-docker run --rm -p 8080:80 wayneclub-website
-```
-
-For implementation details and the complete verification matrix, see [`website/README.md`](website/README.md).
+<sub>💡 *This repository is also the source behind [wayneclub.com](https://wayneclub.com). For website architecture, local development, and CI/CD deployment instructions, please see [DEPLOYMENT.md](DEPLOYMENT.md) or [`website/README.md`](website/README.md).*</sub>

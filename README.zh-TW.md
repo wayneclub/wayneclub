@@ -1,55 +1,50 @@
-# Wayne Club
+# 你好，我是 Wayne (魏廷龍) 👋
 
-[![網站](https://img.shields.io/badge/website-wayneclub.com-111827?style=flat-square)](https://wayneclub.com)
-[![部署](https://img.shields.io/github/actions/workflow/status/wayneclub/wayneclub/container.yml?branch=main&style=flat-square&label=deploy)](https://github.com/wayneclub/wayneclub/actions/workflows/container.yml)
+[![個人網站](https://img.shields.io/badge/Website-wayneclub.com-007AFF?style=flat-square&logo=safari&logoColor=white)](https://wayneclub.com/zh-hant/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrwwei-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrwwei/)
+[![Email](https://img.shields.io/badge/Email-me%40wayneclub.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@wayneclub.com)
+[![English](https://img.shields.io/badge/Language-English-111827?style=flat-square)](README.md)
 
-**網站：** [wayneclub.com](https://wayneclub.com)<br>
-**English:** [README.md](README.md)
+> 後端工程師，專注於建置高可靠分散式系統、正式環境 AI 服務整合與開源工具開發。
 
-Wayne Club 是 Ting-Long（Wayne）Wei 的靜態三語個人網站，介紹後端工程、AI 服務、雲端基礎設施與開源專案，並以 Apple 風格的介面呈現。
+---
 
-## 語言版本
+### ✦ 關於我
 
-- English：`/` 與 `/en/`
-- 繁體中文：`/zh-hant/`
-- 简体中文：`/zh-hans/`
+- 💻 **後端工程**：具備 200 萬以上使用者之高流量金融平台與微服務系統開發經驗，專注於雲端架構與容器化部署。
+- 🤖 **AI 與系統整合**：設計兼具穩定性與低延遲的 AI 應用流程、自動化資料管線與 API 服務。
+- 🎓 **學歷**：南加州大學（USC）資訊科學碩士 · 國立成功大學（NCKU）學士。
+- 🛠️ **開源社群**：多個開源專案作者，累積超過 690+ GitHub Stars。
 
-網站支援依語系顯示內容、明暗外觀偏好、減少動態效果、鍵盤操作，以及取得同意後才啟用的分析功能。
+---
 
-## 正式環境部署
+### ✦ 精選專案
 
-正式環境採用 Docker container-first 架構：
+| 專案 | 簡介 | 技術關鍵字 |
+| :--- | :--- | :--- |
+| **[Subtitle Downloader](https://github.com/wayneclub/Subtitle-Downloader)** | 支援 20+ 家串流影音平台的字幕下載、格式轉換與雙語字幕合併工具。 | `Python` `Automation` `CLI` |
+| **[Apple Dictionary](https://github.com/wayneclub/Apple-Dictionary)** | 整合 macOS 原生「辭典」App 的自訂詞典（牛津、劍橋、韋氏），支援深色模式與離線發音。 | `macOS` `CSS` `Tooling` |
+| **[Wayne Club Portfolio](https://wayneclub.com/zh-hant/)** | 汲取 Apple 質感與原生互動美學的三語個人品牌網站。 | `Static` `Docker` `Nginx` |
+| **[PassBar](https://github.com/wayneclub/PassBar)** | MBE 模擬題律師資格考試練習 Web 應用程式。 | `Web` `Productivity` |
+| **[Mieru](https://github.com/wayneclub/Mieru)** | 針對餐飲與服務評價的文字情感與關鍵洞察分析工具。 | `Python` `Data Analysis` |
 
-1. 推送到 `main` 後啟動 GitHub Actions。
-2. Actions 執行檢查、建置與測試。
-3. 驗證通過後發布 `ghcr.io/wayneclub/wayneclub:latest`。
-4. `/home/ubuntu/docker/docker-compose.yml` 使用該 image 執行網站。
-5. Watchtower 偵測到新 image 後自動更新標記的 container。
+---
 
-正式主機不會直接從 repository 的 `website/` 資料夾提供網站，也不會把 website 原始碼掛載進 Nginx。訂閱與規則檔案獨立放在 `/home/ubuntu/appdata/wayneclub-runtime`，只以 runtime data 形式掛載。
+### ✦ 技術棧與專業領域
 
-## Repository 結構
+- **程式語言：** Python, Java, Go, TypeScript / JavaScript, SQL
+- **後端與雲端技術：** Microservices, RESTful APIs, Docker, CI/CD (GitHub Actions), Nginx, Linux, Cloudflare
+- **工程原則：** 冪等性設計（Idempotency）、高可用性、可觀測性（Observability）、模組化整潔架構
 
-- `website/` — 網站原始 HTML、翻譯、素材、建置腳本與測試
-- `Dockerfile` — 可重現的 multi-stage Nginx image 建置
-- `.github/workflows/container.yml` — 測試與 GHCR 部署流程
-- `README.md` — 預設英文專案說明
+---
 
-## 本機開發
+### ✦ 聯絡方式
 
-```sh
-cd website
-npm ci
-npm run build
-npm run check
-npm test
-```
+- 🌐 **個人網站：** [wayneclub.com](https://wayneclub.com/zh-hant/)
+- 📄 **個人履歷：** [下載英文履歷 PDF](https://wayneclub.com/assets/Ting-Long-Wei-Resume.pdf)
+- 💼 **LinkedIn：** [linkedin.com/in/mrwwei](https://www.linkedin.com/in/mrwwei/)
+- ✉️ **電子郵件：** [me@wayneclub.com](mailto:me@wayneclub.com)
 
-若要從 repository 根目錄用 Docker 預覽建置結果：
+---
 
-```sh
-docker build -t wayneclub-website .
-docker run --rm -p 8080:80 wayneclub-website
-```
-
-完整實作與驗證項目請參考 [`website/README.md`](website/README.md)。
+<sub>💡 *本儲存庫同時為 [wayneclub.com](https://wayneclub.com) 網站原始碼。若欲了解網站架構、本機開發與 CI/CD 部署流程，請參閱 [DEPLOYMENT.md](DEPLOYMENT.md) 或 [`website/README.md`](website/README.md)。*</sub>
