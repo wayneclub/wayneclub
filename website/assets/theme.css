@@ -291,7 +291,7 @@ h2{font-size:clamp(32px,3.8vw,52px);line-height:1.1;letter-spacing:-.035em;font-
 .route.r2{stroke:var(--ink-3);animation-duration:2.4s}.route.r3{stroke:var(--accent-ink);animation-duration:3.6s}
 @keyframes dash{to{stroke-dashoffset:-36}}
 
-.also-built{display:grid;grid-template-columns:auto repeat(4,1fr);align-items:center;gap:8px 20px;margin-top:18px;padding:18px 22px;border-radius:var(--radius)}
+.also-built{display:grid;grid-template-columns:auto repeat(5,1fr);align-items:center;gap:8px 20px;margin-top:18px;padding:18px 22px;border-radius:var(--radius)}
 .also-built a{display:grid;gap:2px;padding:8px 12px;border-radius:var(--radius-sm);text-decoration:none;transition:background .3s}
 .also-built a:hover{background:color-mix(in srgb,var(--ink) 5%,transparent)}
 .also-built b{font-size:15px}

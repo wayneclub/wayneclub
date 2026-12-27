@@ -83,6 +83,7 @@ Sitemap: https://wayneclub.com/sitemap.xml
 - Email: me@wayneclub.com
 
 ## Selected public projects
+- [Tabetai](https://tabetai.wayneclub.com/): AI restaurant finder and booking assistant for Japan.
 - [Subtitle Downloader](https://github.com/wayneclub/Subtitle-Downloader): Python subtitle tooling.
 - [Apple Dictionary](https://github.com/wayneclub/Apple-Dictionary): Custom dictionary with dark mode and offline pronunciation.
 - [PassBar](https://github.com/wayneclub/PassBar): MBE-style bar exam practice.

@@ -74,6 +74,7 @@ const translations = [
 ['An animated map of the full logistics journey: suppliers in Japan, manufacturing plants in Japan and North America, and distribution centers in Europe and the US.','以動態地圖呈現完整物流旅程：日本供應商、日本與北美的製造廠，以及歐洲與美國的配銷中心。','以动态地图呈现完整物流旅程：日本供应商、日本与北美的制造厂，以及欧洲与美国的配送中心。'],
 ['ALSO ON THE SHELF','架上還有','架上还有'],
 ['Automated high-speed rail tickets · ★ 26','高鐵自動訂票 · ★ 26','高铁自动订票 · ★ 26'],
+['AI restaurant finder and booking for Japan','日本餐廳推薦與訂位 AI 助理','日本餐厅推荐与订位 AI 助理'],
 ['Aspect-based restaurant recommendations','依評論面向推薦餐廳','按评论维度推荐餐厅'],
 ['SpellHop, rebuilt in Unity','用 Unity 重新打造的 SpellHop','用 Unity 重新打造的 SpellHop'],
 ['More on GitHub','GitHub 上的更多作品','GitHub 上的更多作品'],['All repositories ↗','所有儲存庫 ↗','所有仓库 ↗'],
