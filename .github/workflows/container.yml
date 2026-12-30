@@ -7,6 +7,7 @@ on:
       - 'Dockerfile'
       - '.dockerignore'
       - 'website/**'
+      - '!website/**/*.md'
       - '.github/workflows/container.yml'
   workflow_dispatch:
 
